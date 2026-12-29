@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CinéPass Map — Cinémas en Île-de-France</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#F6F6F4;color:#14161C;font-family:Inter,system-ui,sans-serif}
+  h1,h2,.display{font-family:'Space Grotesk',Inter,sans-serif}
+  button,input{font-family:inherit;color:inherit}
+  button{cursor:pointer}
+  [hidden]{display:none!important}
+  header{display:flex;flex-wrap:wrap;align-items:center;gap:16px;padding:18px clamp(16px,3vw,40px);background:#fff;border-bottom:1px solid #E6E6E2}
+  .logo{font-size:22px;font-weight:700;display:flex;align-items:center;gap:10px}
+  .logo span{width:14px;height:14px;border-radius:4px;background:#FFC400}
+  .search{flex:1 1 280px;display:flex;align-items:center;gap:10px;background:#F1F2F5;border-radius:14px;padding:0 16px;height:48px}
+  .search input{flex:1;min-width:0;border:0;background:transparent;font-size:15px;font-weight:500}
+  #nearBtn{height:48px;padding:0 20px;border-radius:14px;border:0;background:#FFC400;font-size:14px;font-weight:700}
+  .page{padding:28px clamp(16px,3vw,40px) 48px;display:flex;flex-direction:column;gap:20px}
+  h1{margin:0;font-size:clamp(28px,4vw,44px);line-height:1.1}
+  #summary{margin:6px 0 0;color:#5B606B;font-size:15px}
+  .filters{display:flex;flex-wrap:wrap;gap:24px}
+  .group{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid #D5D6D1;background:#fff;font-size:14px;font-weight:600}
+  .chip[aria-pressed=true]{background:#14161C;border-color:#14161C;color:#fff}
+  .columns{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+  main{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px}
+  .panel{background:#fff;border:2px solid #14161C;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:16px}
+  .panel-top{display:flex;gap:16px;align-items:flex-start}
+  .panel-top h2{margin:0;font-size:24px}
+  .panel-top>div{flex:1;min-width:0}
+  .plain{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid #D5D6D1;background:#fff;font-size:14px;font-weight:600}
+  .row{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;border-top:1px solid #EDEDE9;padding-top:12px}
+  .row>div:first-child{flex:1 1 220px}
+  .row b{font-weight:600;font-size:15px}
+  .muted{color:#5B606B;font-size:13px}
+  .times{display:flex;flex-wrap:wrap;gap:6px}
+  .times a,.times button{display:inline-block;padding:7px 11px;border:1px solid transparent;border-radius:8px;background:#F1F2F5;color:#14161C;text-decoration:none;font-weight:600;font-size:13px;font-variant-numeric:tabular-nums}
+  .times a{background:#FFC400}
+  .times .chosen{border-color:#14161C;box-shadow:0 0 0 1px #14161C}
+  .row.chosen{background:#FFF6D1;border-radius:10px;padding:12px 8px}
+  .name{padding:0;border:0;background:none;text-align:left}
+  .pin.chosen{border:4px solid #fff;box-shadow:0 0 0 4px #FF3B30,0 2px 10px rgba(0,0,0,.6)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
+  .card{text-align:left;display:flex;gap:14px;align-items:center;padding:12px;border-radius:18px;border:1px solid #E6E6E2;background:#fff}
+  .card[aria-current=true]{border-color:#14161C}
+  .card-text{display:flex;flex-direction:column;gap:5px;min-width:0}
+  .card-text .display{font-weight:700;font-size:16px;line-height:1.25}
+  .poster{position:relative;width:76px;height:104px;flex-shrink:0;border-radius:12px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:10px;font:700 22px 'Space Grotesk',sans-serif}
+  .poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #more{align-self:center;min-height:48px;padding:0 24px;border-radius:14px;border:1px solid #14161C;background:#fff;font-size:14px;font-weight:700}
+  aside{flex:1 1 360px;min-width:0;background:#14161C;color:#fff;border-radius:24px;padding:18px;display:flex;flex-direction:column;gap:12px;position:sticky;top:16px}
+  aside h2{margin:0;font-size:18px}
+  #map{width:100%;aspect-ratio:1/1;border-radius:16px;background:#1F222B}
+  .legend{display:flex;gap:18px;font-size:13px;color:#C9CCD4}
+  .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+  .pin{display:block;width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+  .you{display:block;width:16px;height:16px;border-radius:50%;background:#14161C;border:4px solid #FFC400}
+  #viewBtn{display:none}
+  @media (max-width:920px){aside{position:static}}
+  @media (max-width:600px){
+    header{gap:10px;padding:12px 16px}
+    .logo{flex:1 0 100%;font-size:19px}
+    .search{flex:1 1 0;min-width:0;padding:0 12px;height:46px}
+    #nearBtn{height:46px;padding:0 14px}
+    .page{padding:16px 16px 96px;gap:12px}
+    .panel{padding:16px}
+    .panel-top{flex-wrap:wrap;gap:12px}
+    .panel-top h2{font-size:20px}
+    .panel-top .plain{order:-1;flex-basis:100%}
+    h1{font-size:25px}
+    .filters{gap:8px;flex-direction:column}
+    .group{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
+    .group::-webkit-scrollbar{display:none}
+    /* small bubbles, with an invisible margin so they stay easy to tap */
+    .page>*{min-width:0;max-width:100%}
+    .filters{gap:0;flex-wrap:nowrap}
+    .filters .group{min-width:0}
+    .group{gap:6px;padding:4px 16px}
+    .chip{position:relative;flex-shrink:0;min-height:32px;padding:0 11px;font-size:12.5px}
+    .chip::after{content:'';position:absolute;inset:-4px -3px}
+    /* one screen at a time: the list or the map */
+    aside{display:none;flex-basis:100%}
+    body.show-map aside{display:flex}
+    body.show-map main{display:none}
+    #map{aspect-ratio:auto;height:60vh;min-height:320px}
+    #viewBtn{display:block;position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:1000;min-height:48px;padding:0 26px;border:0;border-radius:999px;background:#14161C;color:#fff;font-weight:700;font-size:15px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo display"><span aria-hidden="true"></span>CinéPass Map</div>
+  <label class="search">
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B606B" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+    <input id="search" type="search" aria-label="Rechercher un film, un cinéma, une ville ou un code postal" placeholder="Film, cinéma, ville…">
+  </label>
+  <button type="button" id="nearBtn" aria-pressed="false">Près de moi</button>
+</header>
+<div class="page">
+  <div><h1>Qu’est-ce qu’on va voir ?</h1><p id="summary">Chargement…</p></div>
+  <div class="filters">
+    <div class="group" data-key="day" role="group" aria-label="Jour"></div>
+    <div class="group" data-key="mode" role="group" aria-label="Affichage"></div>
+    <div class="group" data-key="moment" role="group" aria-label="Moment de la journée"></div>
+    <div class="group" data-key="brand" role="group" aria-label="Enseigne"></div>
+  </div>
+  <div class="columns">
+    <main>
+      <section class="panel" id="panel" hidden></section>
+      <div class="grid" id="grid"></div>
+      <p id="none" class="muted" hidden>Rien ne correspond. Essayez une autre recherche ou « Toute la journée ».</p>
+      <button type="button" id="more" hidden>Voir plus</button>
+    </main>
+    <aside>
+      <h2>Les salles</h2>
+      <div id="map"></div>
+      <div class="legend"><span><i style="background:#FFC400"></i>Pathé</span><span><i style="background:#5B8CFF"></i>Partenaires</span></div>
+    </aside>
+  </div>
+  <p class="muted">Séances : <a href="https://www.allocine.fr/">AlloCiné</a>, <a href="https://paris-cine.info/">Paris-Ciné.info</a> et <a href="https://www.filmorama.app/">Filmorama</a>. Les jours à venir ne sont pas disponibles pour toutes les salles. Vérifiez l’horaire auprès du cinéma.</p>
+</div>
+<button type="button" id="viewBtn">Voir la carte</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  const OPTIONS = {
+    mode: [['films','Films'],['cinemas','Cinémas']],
+    moment: [['all','Toute la journée'],['am','Matin'],['pm','Après-midi'],['eve','Soir']],
+    brand: [['all','Toutes les salles'],['pathe','Pathé'],['partenaire','Partenaires']]
+  };
+  const PALETTE = ['#7A2E3A','#1F4E5F','#3D3A7C','#2F5D3A','#8A4B14','#5A2A6B','#263A63','#6B3226'];
+  const state = {mode:'films', moment:'all', brand:'all', q:'', sel:null, limit:18, hl:null, day:null};
+  let cinemas = [], seances = {}, posters = {}, userPos = null, map = null, layer = null, youMarker = null, lastPins = '';
+  const $ = (id) => document.getElementById(id);
+
+  async function loadJson(url){
+    const res = await fetch(url, {cache:'no-cache'});
+    if (!res.ok) throw new Error(url + ' : HTTP ' + res.status);
+    return res.json();
+  }
+
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const plural = (n, w) => n + ' ' + w + (n > 1 ? 's' : '');
+  // Showtimes after midnight belong to the end of the evening, not to the morning.
+  const late = (t) => t < '05:00' ? '~' + t : t;
+  const byTime = (a, b) => late(a) < late(b) ? -1 : late(a) > late(b) ? 1 : 0;
+  const inMoment = (t) => state.moment === 'all' || (state.moment === 'am' ? late(t) < '12:00' : state.moment === 'pm' ? t >= '12:00' && t < '18:00' : late(t) >= '18:00');
+
+  const today = () => new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris'}).format(new Date());
+  const dayLabel = (d) => new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', {weekday:'long', day:'numeric', month:'long'});
+
+  function dist(c){
+    const R = 6371, r = Math.PI / 180;
+    const a = Math.sin((c.lat - userPos.lat) * r / 2) ** 2 + Math.cos(userPos.lat * r) * Math.cos(c.lat * r) * Math.sin((c.lng - userPos.lng) * r / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(a));
+  }
+  const km = (c) => userPos ? ' · ' + dist(c).toFixed(1).replace('.', ',') + ' km' : '';
+  const byNear = (a, b) => userPos ? dist(a) - dist(b) : 0;
+
+  function compute(){
+    const q = state.q.trim().toLowerCase();
+    const films = new Map(), list = [];
+    cinemas.filter(c => state.brand === 'all' || c.brand === state.brand).forEach(c => {
+      // A day that is over is never shown, even if the daily update did not run.
+      const s = (seances[c.id] && seances[c.id].days && seances[c.id].days[state.day]) || [];
+      const place = (c.name + ' ' + c.city + ' ' + c.postal_code).toLowerCase().includes(q);
+      const prog = [];
+      s.forEach(f => {
+        const title = f.title.trim();
+        const times = f.showtimes.filter(inMoment).sort(byTime);
+        if (!times.length || (q && !place && !title.toLowerCase().includes(q))) return;
+        prog.push({title, times, booking:f.booking || {}});
+        if (!films.has(title)) films.set(title, []);
+        films.get(title).push({c, times, booking:f.booking || {}});
+      });
+      if (prog.length || (state.moment === 'all' && (!q || place))) list.push({c, prog, date: state.day});
+    });
+    list.sort((a, b) => userPos ? byNear(a.c, b.c) : b.prog.length - a.prog.length || a.c.name.localeCompare(b.c.name));
+    return {films, list};
+  }
+
+  function tile(title, color, initials, url){
+    const img = url ? `<img src="${esc(url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
+    return `<span class="poster" aria-hidden="true" style="background:${color}">${esc(initials)}${img}</span>`;
+  }
+  function filmTile(title){
+    const color = PALETTE[[...title].reduce((n, ch) => n + ch.charCodeAt(0), 0) % PALETTE.length];
+    const initials = title.split(/[\s:'’-]+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('');
+    return tile(title, color, initials, posters[title]);
+  }
+
+  function card(type, id, picture, title, sub, next){
+    const on = state.sel && state.sel.type === type && state.sel.id === id;
+    return `<button type="button" class="card" data-type="${type}" data-id="${esc(id)}" aria-current="${!!on}">${picture}
+      <span class="card-text"><span class="display">${esc(title)}</span><span class="muted">${esc(sub)}</span><span style="font-size:13px;font-weight:600">${esc(next)}</span></span></button>`;
+  }
+
+  function timeHtml(t, url){
+    return url && url.startsWith('https://s.pathe.fr/')
+      ? `<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="Réserver la séance de ${esc(t)} sur Pathé">${esc(t)}</a>`
+      : `<button type="button">${esc(t)}</button>`;
+  }
+
+  function panelHtml(films, list){
+    let title, sub, rows, picture = '';
+    if (state.sel.type === 'film') {
+      const shows = (films.get(state.sel.id) || []).slice().sort((a, b) => byNear(a.c, b.c));
+      title = state.sel.id; sub = plural(shows.length, 'cinéma'); picture = filmTile(title);
+      rows = shows.map(x => ({name:x.c.name, meta:x.c.city + km(x.c), times:x.times, booking:x.booking, id:x.c.id}));
+    } else {
+      const c = cinemas.find(x => x.id === state.sel.id), x = list.find(y => y.c.id === state.sel.id);
+      title = c.name;
+      sub = [c.address, c.postal_code + ' ' + c.city].filter(Boolean).join(', ') + km(c) + (x && x.date ? ' · séances du ' + dayLabel(x.date) : '');
+      rows = x ? x.prog.map(f => ({name:f.title, meta:'', times:f.times, booking:f.booking, id:c.id})) : [];
+    }
+    return `<div class="panel-top">${picture}<div><h2>${esc(title)}</h2><div class="muted">${esc(sub)}</div></div><button type="button" class="plain" data-close>Fermer</button></div>`
+      + (rows.some(r => r.times.some(t => r.booking[t])) ? '<p class="muted" style="margin:0">Horaires en jaune : réservation sur Pathé.</p>' : '')
+      + rows.map(r => `<div class="row${state.sel.type === 'film' && r.id === state.hl ? ' chosen' : ''}" data-cinema="${esc(r.id)}"><div><button type="button" class="name"><b>${esc(r.name)}</b></button><div class="muted">${esc(r.meta)}</div></div><div class="times">${r.times.map(t => timeHtml(t, r.booking[t])).join('')}</div></div>`).join('')
+      + (rows.length ? '' : '<p class="muted">Aucune séance relevée pour ces filtres.</p>');
+  }
+
+  function renderMap(films, list){
+    if (!map) return;
+    const shown = state.sel && state.sel.type === 'film' ? (films.get(state.sel.id) || []).map(x => x.c) : list.map(x => x.c);
+    const selected = state.hl;
+    const key = shown.map(c => c.id).join() + '|' + selected;
+    if (key === lastPins) return;
+    lastPins = key;
+    layer.clearLayers();
+    shown.forEach(c => {
+      const size = c.id === selected ? 28 : 16;
+      const icon = L.divIcon({className:'', iconSize:[size,size], iconAnchor:[size/2,size/2],
+        html:`<span class="pin${c.id === selected ? ' chosen' : ''}" style="width:${size}px;height:${size}px;background:${c.brand === 'pathe' ? '#FFC400' : '#5B8CFF'}"></span>`});
+      const marker = L.marker([c.lat, c.lng], {icon, title:c.name, alt:c.name, zIndexOffset: c.id === selected ? 1000 : 0})
+        .addTo(layer).on('click', () => select('cinema', c.id));
+      if (c.id === selected) marker.bindTooltip(esc(c.name), {permanent:true, direction:'top', offset:[0,-18]}).openTooltip();
+    });
+  }
+
+  function render(){
+    const {films, list} = compute();
+    const titles = [...films.keys()].sort((a, b) => films.get(b).length - films.get(a).length || a.localeCompare(b));
+    $('summary').textContent = plural(titles.length, 'film') + ' à l’affiche ' + (state.day === today() ? 'aujourd’hui' : dayLabel(state.day)) + ' dans ' + plural(list.filter(x => x.prog.length).length, 'cinéma') + ' CinéPass d’Île-de-France';
+    document.querySelectorAll('.group').forEach(g => {
+      const key = g.dataset.key;
+      g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.value === state[key])));
+    });
+    const items = state.mode === 'films' ? titles : list;
+    $('grid').innerHTML = items.slice(0, state.limit).map(it => {
+      if (state.mode === 'films') {
+        const shows = films.get(it);
+        return card('film', it, filmTile(it), it, plural(shows.length, 'cinéma'), 'Dès ' + shows.flatMap(x => x.times).sort(byTime)[0]);
+      }
+      const pathe = it.c.brand === 'pathe';
+      return card('cinema', it.c.id, tile(it.c.name, pathe ? '#7A5B00' : '#2B4A99', pathe ? 'P' : 'CP'), it.c.name, it.c.city + km(it.c),
+        it.prog.length ? plural(it.prog.length, 'film') : 'Séances non relevées');
+    }).join('');
+    $('none').hidden = !!items.length;
+    $('more').hidden = items.length <= state.limit;
+    $('panel').hidden = !state.sel;
+    $('panel').innerHTML = state.sel ? panelHtml(films, list) : '';
+    renderMap(films, list);
+  }
+
+  function showMap(on){
+    document.body.classList.toggle('show-map', on);
+    $('viewBtn').textContent = on ? 'Voir la liste' : 'Voir la carte';
+    if (on && map) setTimeout(() => { map.invalidateSize(); focusMap(); const {films, list} = compute(); lastPins = ''; renderMap(films, list); }, 50);
+  }
+
+  function focusMap(){
+    const c = state.hl && cinemas.find(x => x.id === state.hl);
+    if (c && map) map.setView([c.lat, c.lng], 14, {animate:false});
+  }
+
+  // Marks a cinema on the map without rebuilding the list, so that a booking link still opens.
+  function highlight(id){
+    state.hl = id;
+    document.querySelectorAll('#panel .row').forEach(r => r.classList.toggle('chosen', state.sel.type === 'film' && r.dataset.cinema === id));
+    const {films, list} = compute();
+    renderMap(films, list);
+    focusMap();
+  }
+
+  function select(type, id){
+    showMap(false);
+    state.sel = {type, id};
+    state.hl = type === 'cinema' ? id : null;
+    render();
+    $('panel').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
+    focusMap();
+  }
+
+  // Today and the seven days that follow. Days that are over are never offered.
+  const addDays = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  state.day = today();
+  OPTIONS.day = Array.from({length:8}, (_, i) => {
+    const d = addDays(state.day, i);
+    const short = new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', {weekday:'short', day:'numeric'});
+    return [d, i === 0 ? 'Aujourd’hui' : i === 1 ? 'Demain' : short];
+  });
+
+  document.querySelectorAll('.group').forEach(g => {
+    const key = g.dataset.key;
+    g.innerHTML = OPTIONS[key].map(([v, label]) => `<button type="button" class="chip" data-value="${v}">${label}</button>`).join('');
+    g.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      state[key] = b.dataset.value; state.limit = 18;
+      if (key === 'mode') { state.sel = null; state.hl = null; }
+      render();
+    });
+  });
+  $('search').addEventListener('input', (e) => { state.q = e.target.value; state.limit = 18; state.sel = null; state.hl = null; render(); });
+  $('grid').addEventListener('click', (e) => { const b = e.target.closest('.card'); if (b) select(b.dataset.type, b.dataset.id); });
+  $('panel').addEventListener('click', (e) => {
+    if (e.target.closest('[data-close]')) { state.sel = null; state.hl = null; return render(); }
+    const row = e.target.closest('.row');
+    if (!row || !e.target.closest('a,button')) return;
+    document.querySelectorAll('#panel .times .chosen').forEach(x => x.classList.remove('chosen'));
+    const time = e.target.closest('.times a,.times button');
+    if (time) time.classList.add('chosen');
+    highlight(row.dataset.cinema);
+  });
+  $('more').addEventListener('click', () => { state.limit += 18; render(); });
+
+  $('viewBtn').addEventListener('click', () => { showMap(!document.body.classList.contains('show-map')); window.scrollTo(0, 0); });
+
+  $('nearBtn').addEventListener('click', () => {
+    const btn = $('nearBtn');
+    const reset = () => { btn.disabled = false; btn.textContent = 'Près de moi'; };
+    if (userPos) {
+      userPos = null; btn.setAttribute('aria-pressed', 'false'); reset();
+      if (youMarker) youMarker.remove();
+      return render();
+    }
+    if (!navigator.geolocation) return alert("La géolocalisation n'est pas disponible sur cet appareil.");
+    btn.disabled = true; btn.textContent = 'Localisation…';
+    navigator.geolocation.getCurrentPosition(pos => {
+      userPos = {lat:pos.coords.latitude, lng:pos.coords.longitude};
+      reset(); btn.textContent = 'Près de moi ✓'; btn.setAttribute('aria-pressed', 'true');
+      if (map) {
+        youMarker = L.marker([userPos.lat, userPos.lng], {icon:L.divIcon({className:'', html:'<span class="you"></span>', iconSize:[16,16], iconAnchor:[8,8]}), title:'Vous êtes ici'}).addTo(map);
+        map.setView([userPos.lat, userPos.lng], 12);
+      }
+      state.mode = 'cinemas'; state.sel = null; state.hl = null; state.limit = 18;
+      render();
+    }, err => { reset(); alert('Impossible de récupérer votre position : ' + err.message); }, {enableHighAccuracy:true, timeout:10000});
+  });
+
+  async function boot(){
+    // The list stays usable if the map library cannot be loaded.
+    if (window.L) {
+      map = L.map('map').setView([48.8566, 2.3522], 11);
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {attribution:'&copy; OpenStreetMap contributors', maxZoom:19}).addTo(map);
+      layer = L.layerGroup().addTo(map);
+    }
+    try { cinemas = await loadJson('data/cinemas.json'); }
+    catch (e) { $('summary').textContent = 'Impossible de charger la liste des cinémas.'; return; }
+    try { seances = await loadJson('data/seances.json'); } catch (e) { /* cinemas still shown */ }
+    try { posters = await loadJson('data/affiches.json'); } catch (e) { /* posters are optional */ }
+    render();
+  }
+  boot();
+})();
+</script>
+</body>
+</html>

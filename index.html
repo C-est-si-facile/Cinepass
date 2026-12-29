@@ -76,7 +76,9 @@
     .group{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}
     .group::-webkit-scrollbar{display:none}
     /* small bubbles, with an invisible margin so they stay easy to tap */
-    .filters{gap:0}
+    .page>*{min-width:0;max-width:100%}
+    .filters{gap:0;flex-wrap:nowrap}
+    .filters .group{min-width:0}
     .group{gap:6px;padding:4px 16px}
     .chip{position:relative;flex-shrink:0;min-height:32px;padding:0 11px;font-size:12.5px}
     .chip::after{content:'';position:absolute;inset:-4px -3px}
@@ -101,6 +103,7 @@
 <div class="page">
   <div><h1>Qu’est-ce qu’on va voir ?</h1><p id="summary">Chargement…</p></div>
   <div class="filters">
+    <div class="group" data-key="day" role="group" aria-label="Jour"></div>
     <div class="group" data-key="mode" role="group" aria-label="Affichage"></div>
     <div class="group" data-key="moment" role="group" aria-label="Moment de la journée"></div>
     <div class="group" data-key="brand" role="group" aria-label="Enseigne"></div>
@@ -118,6 +121,7 @@
       <div class="legend"><span><i style="background:#FFC400"></i>Pathé</span><span><i style="background:#5B8CFF"></i>Partenaires</span></div>
     </aside>
   </div>
+  <p class="muted">Séances : <a href="https://www.allocine.fr/">AlloCiné</a>, <a href="https://paris-cine.info/">Paris-Ciné.info</a> et <a href="https://www.filmorama.app/">Filmorama</a>. Les jours à venir ne sont pas disponibles pour toutes les salles. Vérifiez l’horaire auprès du cinéma.</p>
 </div>
 <button type="button" id="viewBtn">Voir la carte</button>
 
@@ -131,7 +135,7 @@
     brand: [['all','Toutes les salles'],['pathe','Pathé'],['partenaire','Partenaires']]
   };
   const PALETTE = ['#7A2E3A','#1F4E5F','#3D3A7C','#2F5D3A','#8A4B14','#5A2A6B','#263A63','#6B3226'];
-  const state = {mode:'films', moment:'all', brand:'all', q:'', sel:null, limit:18, hl:null};
+  const state = {mode:'films', moment:'all', brand:'all', q:'', sel:null, limit:18, hl:null, day:null};
   let cinemas = [], seances = {}, posters = {}, userPos = null, map = null, layer = null, youMarker = null, lastPins = '';
   const $ = (id) => document.getElementById(id);
 
@@ -164,10 +168,10 @@
     const films = new Map(), list = [];
     cinemas.filter(c => state.brand === 'all' || c.brand === state.brand).forEach(c => {
       // A day that is over is never shown, even if the daily update did not run.
-      const s = seances[c.id] && seances[c.id].date === today() ? seances[c.id] : null;
+      const s = (seances[c.id] && seances[c.id].days && seances[c.id].days[state.day]) || [];
       const place = (c.name + ' ' + c.city + ' ' + c.postal_code).toLowerCase().includes(q);
       const prog = [];
-      ((s && s.films) || []).forEach(f => {
+      s.forEach(f => {
         const title = f.title.trim();
         const times = f.showtimes.filter(inMoment).sort(byTime);
         if (!times.length || (q && !place && !title.toLowerCase().includes(q))) return;
@@ -175,7 +179,7 @@
         if (!films.has(title)) films.set(title, []);
         films.get(title).push({c, times, booking:f.booking || {}});
       });
-      if (prog.length || (state.moment === 'all' && (!q || place))) list.push({c, prog, date: s ? s.date : ''});
+      if (prog.length || (state.moment === 'all' && (!q || place))) list.push({c, prog, date: state.day});
     });
     list.sort((a, b) => userPos ? byNear(a.c, b.c) : b.prog.length - a.prog.length || a.c.name.localeCompare(b.c.name));
     return {films, list};
@@ -242,7 +246,7 @@
   function render(){
     const {films, list} = compute();
     const titles = [...films.keys()].sort((a, b) => films.get(b).length - films.get(a).length || a.localeCompare(b));
-    $('summary').textContent = plural(titles.length, 'film') + ' à l’affiche aujourd’hui dans ' + plural(list.filter(x => x.prog.length).length, 'cinéma') + ' CinéPass d’Île-de-France';
+    $('summary').textContent = plural(titles.length, 'film') + ' à l’affiche ' + (state.day === today() ? 'aujourd’hui' : dayLabel(state.day)) + ' dans ' + plural(list.filter(x => x.prog.length).length, 'cinéma') + ' CinéPass d’Île-de-France';
     document.querySelectorAll('.group').forEach(g => {
       const key = g.dataset.key;
       g.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.value === state[key])));
@@ -292,6 +296,15 @@
     $('panel').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
     focusMap();
   }
+
+  // Today and the seven days that follow. Days that are over are never offered.
+  const addDays = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  state.day = today();
+  OPTIONS.day = Array.from({length:8}, (_, i) => {
+    const d = addDays(state.day, i);
+    const short = new Date(d + 'T12:00:00').toLocaleDateString('fr-FR', {weekday:'short', day:'numeric'});
+    return [d, i === 0 ? 'Aujourd’hui' : i === 1 ? 'Demain' : short];
+  });
 
   document.querySelectorAll('.group').forEach(g => {
     const key = g.dataset.key;
