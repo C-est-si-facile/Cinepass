@@ -1,0 +1,2206 @@
+{
+ "3-cines-robespierre": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "14:00",
+     "20:00"
+    ]
+   },
+   {
+    "title": "Wildwood : La Prophétie de la forêt",
+    "showtimes": [
+     "13:45",
+     "18:05"
+    ]
+   },
+   {
+    "title": "Le Chat chapeauté",
+    "showtimes": [
+     "14:10"
+    ]
+   },
+   {
+    "title": "Léo, le chant des océans",
+    "showtimes": [
+     "16:15"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "16:20"
+    ]
+   },
+   {
+    "title": "Astérix - Le Royaume de Nubie",
+    "showtimes": [
+     "16:30",
+     "18:15",
+     "20:30"
+    ]
+   },
+   {
+    "title": "15/18",
+    "showtimes": [
+     "17:45"
+    ]
+   },
+   {
+    "title": "La Vie est belle",
+    "showtimes": [
+     "19:45"
+    ]
+   }
+  ]
+ },
+ "5-caumartin": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Une famille de Singapour",
+    "showtimes": [
+     "11:20",
+     "14:10",
+     "17:05",
+     "20:00"
+    ]
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "11:20",
+     "13:50",
+     "17:45",
+     "20:20"
+    ]
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "11:20",
+     "14:15",
+     "17:10",
+     "20:05"
+    ]
+   },
+   {
+    "title": "Fatherland",
+    "showtimes": [
+     "11:20",
+     "15:10",
+     "16:50"
+    ]
+   },
+   {
+    "title": "Mariage au goût d'orange",
+    "showtimes": [
+     "11:30",
+     "13:00",
+     "16:15",
+     "18:30",
+     "20:45"
+    ]
+   },
+   {
+    "title": "Wild Horse Nine",
+    "showtimes": [
+     "13:50",
+     "20:45"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "16:20"
+    ]
+   },
+   {
+    "title": "Paper Tiger",
+    "showtimes": [
+     "18:30"
+    ]
+   }
+  ]
+ },
+ "arlequin": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "20:15"
+    ]
+   },
+   {
+    "title": "Viendra la révolution",
+    "showtimes": [
+     "21:00"
+    ]
+   }
+  ]
+ },
+ "balzac": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Billie, à la croisée des mondes",
+    "showtimes": [
+     "18:15"
+    ]
+   },
+   {
+    "title": "Claude",
+    "showtimes": [
+     "20:30"
+    ]
+   }
+  ]
+ },
+ "chaplin-denfert": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Gruffalo, de père en fils",
+    "showtimes": [
+     "10:15"
+    ]
+   },
+   {
+    "title": "Le Mystère Lucy Lost",
+    "showtimes": [
+     "11:35"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "13:40"
+    ]
+   },
+   {
+    "title": "Le Merveilleux hiver de Tom le chat",
+    "showtimes": [
+     "15:15"
+    ]
+   },
+   {
+    "title": "Moulin",
+    "showtimes": [
+     "16:40"
+    ]
+   },
+   {
+    "title": "Everybody Digs Bill Evans",
+    "showtimes": [
+     "19:15"
+    ]
+   },
+   {
+    "title": "Il faut brûler Maman",
+    "showtimes": [
+     "21:20"
+    ]
+   }
+  ]
+ },
+ "cine-massy": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Roma Elastica",
+    "showtimes": [
+     "21:15"
+    ]
+   },
+   {
+    "title": "Jupiter",
+    "showtimes": [
+     "19:00"
+    ]
+   },
+   {
+    "title": "Je vois des immeubles tomber comme la foudre",
+    "showtimes": [
+     "19:15"
+    ]
+   },
+   {
+    "title": "Fatherland",
+    "showtimes": [
+     "19:30"
+    ]
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "20:30"
+    ]
+   },
+   {
+    "title": "Carmen, l’oiseau rebelle",
+    "showtimes": [
+     "21:00"
+    ]
+   }
+  ]
+ },
+ "cinema-des-cineastes": {
+  "date": "2026-12-30",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "The Last Pickpocket in New York",
+    "showtimes": [
+     "13:30",
+     "18:30"
+    ]
+   },
+   {
+    "title": "9 Temples vers le ciel",
+    "showtimes": [
+     "13:30"
+    ]
+   },
+   {
+    "title": "You Can See Everything",
+    "showtimes": [
+     "15:15",
+     "20:30"
+    ]
+   },
+   {
+    "title": "Les Cœurs affamés",
+    "showtimes": [
+     "16:30",
+     "20:30"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "10:00"
+    ]
+   },
+   {
+    "title": "Gruffalo, de père en fils",
+    "showtimes": [
+     "10:00"
+    ]
+   },
+   {
+    "title": "Dernier coup de chapeau pour Capelito",
+    "showtimes": [
+     "10:30"
+    ]
+   },
+   {
+    "title": "Si tu tends l'oreille",
+    "showtimes": [
+     "11:15"
+    ]
+   },
+   {
+    "title": "Carmen, l’oiseau rebelle",
+    "showtimes": [
+     "11:30"
+    ]
+   },
+   {
+    "title": "Le Corset",
+    "showtimes": [
+     "11:30"
+    ]
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "13:30",
+     "20:30"
+    ]
+   },
+   {
+    "title": "Je vois des immeubles tomber comme la foudre",
+    "showtimes": [
+     "13:30"
+    ]
+   },
+   {
+    "title": "Une famille de Singapour",
+    "showtimes": [
+     "15:45",
+     "20:30"
+    ]
+   },
+   {
+    "title": "Roma Elastica",
+    "showtimes": [
+     "16:10"
+    ]
+   },
+   {
+    "title": "Mariage au goût d'orange",
+    "showtimes": [
+     "18:15"
+    ]
+   },
+   {
+    "title": "Mysterious Skin",
+    "showtimes": [
+     "18:30"
+    ]
+   },
+   {
+    "title": "Fatherland",
+    "showtimes": [
+     "18:45"
+    ]
+   }
+  ]
+ },
+ "cinema-du-pantheon": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Les Éléphants dans la brume",
+    "showtimes": [
+     "14:30"
+    ]
+   },
+   {
+    "title": "Fjord",
+    "showtimes": [
+     "16:30"
+    ]
+   },
+   {
+    "title": "27 ans et demi",
+    "showtimes": [
+     "19:15"
+    ]
+   },
+   {
+    "title": "Gremlins",
+    "showtimes": [
+     "21:00"
+    ]
+   }
+  ]
+ },
+ "gaumont-disney-village": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3201S191535/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3201S191539/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:15",
+     "22:45",
+     "23:00"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3201S191534/booking",
+     "22:45": "https://s.pathe.fr/fr/V3201S190901/booking",
+     "23:00": "https://s.pathe.fr/fr/V3201S191543/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3201S191536/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:30",
+     "22:50",
+     "23:00"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3201S191538/booking",
+     "23:00": "https://s.pathe.fr/fr/V3201S191544/booking",
+     "22:50": "https://s.pathe.fr/fr/V3201S191541/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3201S191537/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3201S191540/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "22:50"
+    ],
+    "booking": {
+     "22:50": "https://s.pathe.fr/fr/V3201S191542/booking"
+    }
+   }
+  ]
+ },
+ "la-geode": {
+  "date": "2026-12-30",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Antarctique : Une aventure au cœur de la  banquise",
+    "showtimes": [
+     "10:00",
+     "14:00",
+     "17:45"
+    ],
+    "booking": {
+     "10:00": "https://s.pathe.fr/fr/V3167S7020/booking",
+     "14:00": "https://s.pathe.fr/fr/V3167S7022/booking",
+     "17:45": "https://s.pathe.fr/fr/V3167S7721/booking"
+    }
+   },
+   {
+    "title": "Les baleines bleues : le retour des géants",
+    "showtimes": [
+     "11:15"
+    ],
+    "booking": {
+     "11:15": "https://s.pathe.fr/fr/V3167S7021/booking"
+    }
+   },
+   {
+    "title": "Deep Sky",
+    "showtimes": [
+     "15:15"
+    ],
+    "booking": {
+     "15:15": "https://s.pathe.fr/fr/V3167S7023/booking"
+    }
+   },
+   {
+    "title": "Le Royaume des requins",
+    "showtimes": [
+     "16:30"
+    ],
+    "booking": {
+     "16:30": "https://s.pathe.fr/fr/V3167S7212/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "19:15"
+    ],
+    "booking": {
+     "19:15": "https://s.pathe.fr/fr/V3167S7722/booking"
+    }
+   }
+  ]
+ },
+ "le-brady": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Le Merveilleux hiver de Tom le chat",
+    "showtimes": [
+     "10:00"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "10:10"
+    ]
+   },
+   {
+    "title": "En promenade...",
+    "showtimes": [
+     "10:15"
+    ]
+   },
+   {
+    "title": "Dernier coup de chapeau pour Capelito",
+    "showtimes": [
+     "11:00"
+    ]
+   },
+   {
+    "title": "Moulin",
+    "showtimes": [
+     "11:10"
+    ]
+   },
+   {
+    "title": "Le Labyrinthe de Pan",
+    "showtimes": [
+     "11:30"
+    ]
+   },
+   {
+    "title": "Les Amants du Pont-Neuf",
+    "showtimes": [
+     "11:45"
+    ]
+   },
+   {
+    "title": "Un peu avant minuit",
+    "showtimes": [
+     "13:30"
+    ]
+   },
+   {
+    "title": "Les Braves (Coward)",
+    "showtimes": [
+     "13:35",
+     "19:20"
+    ]
+   },
+   {
+    "title": "Princes et princesses",
+    "showtimes": [
+     "14:00"
+    ]
+   },
+   {
+    "title": "Camembert",
+    "showtimes": [
+     "15:20",
+     "21:35"
+    ]
+   },
+   {
+    "title": "Un bon petit soldat",
+    "showtimes": [
+     "15:30",
+     "19:10"
+    ]
+   },
+   {
+    "title": "Congo Boy",
+    "showtimes": [
+     "15:50"
+    ]
+   },
+   {
+    "title": "Behemoth!",
+    "showtimes": [
+     "17:00"
+    ]
+   },
+   {
+    "title": "Minotaure",
+    "showtimes": [
+     "17:20"
+    ]
+   },
+   {
+    "title": "Le Corset",
+    "showtimes": [
+     "17:30",
+     "19:50"
+    ]
+   },
+   {
+    "title": "Hope",
+    "showtimes": [
+     "21:00"
+    ]
+   },
+   {
+    "title": "Les Diables",
+    "showtimes": [
+     "21:25"
+    ]
+   }
+  ]
+ },
+ "le-grand-action": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "La Faille",
+    "showtimes": [
+     "13:10",
+     "17:10"
+    ]
+   },
+   {
+    "title": "The Yards",
+    "showtimes": [
+     "14:15"
+    ]
+   },
+   {
+    "title": "Route Algéricaine",
+    "showtimes": [
+     "14:30",
+     "16:45",
+     "19:00",
+     "21:15"
+    ]
+   },
+   {
+    "title": "Les Horizons disparus",
+    "showtimes": [
+     "15:15"
+    ]
+   },
+   {
+    "title": "Paper Tiger",
+    "showtimes": [
+     "16:30",
+     "18:45",
+     "21:00"
+    ]
+   },
+   {
+    "title": "Le Gang des bois du temple",
+    "showtimes": [
+     "19:20"
+    ]
+   },
+   {
+    "title": "Terminal Sud",
+    "showtimes": [
+     "21:30"
+    ]
+   }
+  ]
+ },
+ "les-7-batignolles": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Wildwood : La Prophétie de la forêt",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V3017S60779/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3017S60746/booking"
+    }
+   },
+   {
+    "title": "Jupiter",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3017S60747/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3017S60748/booking"
+    }
+   }
+  ]
+ },
+ "les-capucins": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "10:30",
+     "14:30",
+     "16:55",
+     "21:15"
+    ]
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "16:10",
+     "18:55",
+     "21:15"
+    ]
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "10:30",
+     "14:50",
+     "17:45",
+     "20:45"
+    ]
+   },
+   {
+    "title": "Astérix - Le Royaume de Nubie",
+    "showtimes": [
+     "10:30",
+     "12:20",
+     "14:40",
+     "19:20"
+    ]
+   },
+   {
+    "title": "Billie, à la croisée des mondes",
+    "showtimes": [
+     "10:30",
+     "13:00",
+     "14:00"
+    ]
+   },
+   {
+    "title": "Claude",
+    "showtimes": [
+     "12:40"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "13:10"
+    ]
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "16:30",
+     "18:30",
+     "21:10"
+    ]
+   }
+  ]
+ },
+ "luminor-hotel-de-ville": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Solo Mamma",
+    "showtimes": [
+     "20:10"
+    ]
+   },
+   {
+    "title": "Route Algéricaine",
+    "showtimes": [
+     "13:00",
+     "15:05",
+     "17:10",
+     "19:15"
+    ]
+   },
+   {
+    "title": "Barça Zou",
+    "showtimes": [
+     "13:00",
+     "21:20"
+    ]
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "14:45"
+    ]
+   },
+   {
+    "title": "Les Horizons disparus",
+    "showtimes": [
+     "16:15"
+    ]
+   },
+   {
+    "title": "Gabin",
+    "showtimes": [
+     "18:10"
+    ]
+   }
+  ]
+ },
+ "max-linder": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "11:10",
+     "14:20",
+     "17:30",
+     "20:45"
+    ]
+   }
+  ]
+ },
+ "pathe-aeroville": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "21:30",
+     "21:50"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3267S163934/booking",
+     "21:50": "https://s.pathe.fr/fr/V3267S163927/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3267S163932/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:30",
+     "22:00",
+     "22:15",
+     "22:20"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3267S163926/booking",
+     "22:00": "https://s.pathe.fr/fr/V3267S163928/booking",
+     "22:15": "https://s.pathe.fr/fr/V3267S163925/booking",
+     "22:20": "https://s.pathe.fr/fr/V3267S163930/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:10"
+    ],
+    "booking": {
+     "22:10": "https://s.pathe.fr/fr/V3267S163929/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3267S163931/booking"
+    }
+   },
+   {
+    "title": "Astérix - Le Royaume de Nubie",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3267S163933/booking"
+    }
+   }
+  ]
+ },
+ "pathe-alesia": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3132S125299/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "21:15"
+    ],
+    "booking": {
+     "21:15": "https://s.pathe.fr/fr/V3132S125297/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:00",
+     "23:20"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3132S125298/booking",
+     "23:20": "https://s.pathe.fr/fr/V3132S125303/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3132S125300/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:40",
+     "23:00"
+    ],
+    "booking": {
+     "22:40": "https://s.pathe.fr/fr/V3132S125301/booking",
+     "23:00": "https://s.pathe.fr/fr/V3132S125302/booking"
+    }
+   }
+  ]
+ },
+ "pathe-aquaboulevard": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "21:20",
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3140S175057/booking",
+     "21:20": "https://s.pathe.fr/fr/V3140S175052/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3140S175060/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:30",
+     "22:35"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3140S175055/booking",
+     "22:35": "https://s.pathe.fr/fr/V3140S175061/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3140S175056/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3140S175058/booking"
+    }
+   },
+   {
+    "title": "Wildwood : La Prophétie de la forêt",
+    "showtimes": [
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3140S175059/booking"
+    }
+   }
+  ]
+ },
+ "pathe-beaugrenelle": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3166S166131/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3166S166132/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "20:45",
+     "21:25",
+     "22:55",
+     "23:40",
+     "23:55"
+    ],
+    "booking": {
+     "21:25": "https://s.pathe.fr/fr/V3166S166130/booking",
+     "23:55": "https://s.pathe.fr/fr/V3166S166138/booking",
+     "20:45": "https://s.pathe.fr/fr/V3166S166128/booking",
+     "22:55": "https://s.pathe.fr/fr/V3166S166134/booking",
+     "23:40": "https://s.pathe.fr/fr/V3166S166137/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:15",
+     "23:15"
+    ],
+    "booking": {
+     "21:15": "https://s.pathe.fr/fr/V3166S166129/booking",
+     "23:15": "https://s.pathe.fr/fr/V3166S166136/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:40"
+    ],
+    "booking": {
+     "22:40": "https://s.pathe.fr/fr/V3166S166133/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:55"
+    ],
+    "booking": {
+     "22:55": "https://s.pathe.fr/fr/V3166S166135/booking"
+    }
+   }
+  ]
+ },
+ "pathe-belle-epine": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "King",
+    "showtimes": [
+     "21:20"
+    ],
+    "booking": {
+     "21:20": "https://s.pathe.fr/fr/V1130S230006/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V1130S230009/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V1130S230014/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:15",
+     "21:45",
+     "22:05",
+     "22:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V1130S230007/booking",
+     "22:05": "https://s.pathe.fr/fr/V1130S230010/booking",
+     "22:45": "https://s.pathe.fr/fr/V1130S230016/booking",
+     "21:15": "https://s.pathe.fr/fr/V1130S230005/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V1130S230008/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:15",
+     "22:30"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V1130S230011/booking",
+     "22:30": "https://s.pathe.fr/fr/V1130S230013/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V1130S230012/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V1130S230015/booking"
+    }
+   }
+  ]
+ },
+ "pathe-bnp-paribas": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3116S62315/booking"
+    }
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3116S62312/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3116S62314/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3116S62313/booking"
+    }
+   }
+  ]
+ },
+ "pathe-boulogne": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3226S96303/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3226S96301/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3226S96302/booking"
+    }
+   },
+   {
+    "title": "Paper Tiger",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3226S96304/booking"
+    }
+   }
+  ]
+ },
+ "pathe-carre-senart": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3224S244187/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3224S244189/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:30",
+     "22:00",
+     "22:25"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3224S244184/booking",
+     "22:25": "https://s.pathe.fr/fr/V3224S244188/booking",
+     "22:00": "https://s.pathe.fr/fr/V3224S244185/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:15",
+     "22:45"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3224S244186/booking",
+     "22:45": "https://s.pathe.fr/fr/V3224S242185/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3224S244191/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:35"
+    ],
+    "booking": {
+     "22:35": "https://s.pathe.fr/fr/V3224S244192/booking"
+    }
+   },
+   {
+    "title": "Infirmary",
+    "showtimes": [
+     "22:35"
+    ],
+    "booking": {
+     "22:35": "https://s.pathe.fr/fr/V3224S244190/booking"
+    }
+   }
+  ]
+ },
+ "pathe-conflans": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:25"
+    ],
+    "booking": {
+     "22:25": "https://s.pathe.fr/fr/V3220S185398/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3220S185399/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:15",
+     "22:00",
+     "22:30"
+    ],
+    "booking": {
+     "21:15": "https://s.pathe.fr/fr/V3220S183569/booking",
+     "22:00": "https://s.pathe.fr/fr/V3220S185396/booking",
+     "22:30": "https://s.pathe.fr/fr/V3220S185400/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:30",
+     "21:55",
+     "22:15"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3220S185394/booking",
+     "22:15": "https://s.pathe.fr/fr/V3220S180069/booking",
+     "21:55": "https://s.pathe.fr/fr/V3220S185395/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3220S185397/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3220S185402/booking"
+    }
+   },
+   {
+    "title": "Malfaisante",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3220S185401/booking"
+    }
+   }
+  ]
+ },
+ "pathe-convention": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3136S148316/booking"
+    }
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V3136S148312/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3136S148313/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:05"
+    ],
+    "booking": {
+     "22:05": "https://s.pathe.fr/fr/V3136S148314/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:10"
+    ],
+    "booking": {
+     "22:10": "https://s.pathe.fr/fr/V3136S148315/booking"
+    }
+   },
+   {
+    "title": "Club Kid",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3136S148317/booking"
+    }
+   }
+  ]
+ },
+ "pathe-dammarie": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3380S121254/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3380S121253/booking"
+    }
+   }
+  ]
+ },
+ "pathe-ile-seguin": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3359S6499/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:00",
+     "22:50"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3359S5520/booking",
+     "22:50": "https://s.pathe.fr/fr/V3359S6503/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3359S6501/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3359S6502/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "23:10"
+    ],
+    "booking": {
+     "23:10": "https://s.pathe.fr/fr/V3359S6504/booking"
+    }
+   }
+  ]
+ },
+ "pathe-la-villette": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3168S193734/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "23:15"
+    ],
+    "booking": {
+     "23:15": "https://s.pathe.fr/fr/V3168S193740/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:15",
+     "22:00",
+     "22:45",
+     "23:15"
+    ],
+    "booking": {
+     "21:15": "https://s.pathe.fr/fr/V3168S193733/booking",
+     "22:00": "https://s.pathe.fr/fr/V3168S193736/booking",
+     "22:45": "https://s.pathe.fr/fr/V3168S193742/booking",
+     "23:15": "https://s.pathe.fr/fr/V3168S193745/booking"
+    }
+   },
+   {
+    "title": "La Famille indienne",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3168S193735/booking"
+    }
+   },
+   {
+    "title": "Wildwood : La Prophétie de la forêt",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3168S193739/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:30",
+     "23:00",
+     "23:15"
+    ],
+    "booking": {
+     "23:00": "https://s.pathe.fr/fr/V3168S193743/booking",
+     "22:30": "https://s.pathe.fr/fr/V3168S193741/booking",
+     "23:15": "https://s.pathe.fr/fr/V3168S188022/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "23:00"
+    ],
+    "booking": {
+     "23:00": "https://s.pathe.fr/fr/V3168S193744/booking"
+    }
+   }
+  ]
+ },
+ "pathe-les-fauvettes": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3143S81248/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3143S81250/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V3143S81249/booking"
+    }
+   }
+  ]
+ },
+ "pathe-levallois": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3292S116331/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3292S116330/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3292S116329/booking"
+    }
+   }
+  ]
+ },
+ "pathe-massy": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3269S133552/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3269S133554/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:15",
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3269S133550/booking",
+     "21:15": "https://s.pathe.fr/fr/V3269S133528/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:45",
+     "22:35"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3269S133549/booking",
+     "22:35": "https://s.pathe.fr/fr/V3269S133553/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:20"
+    ],
+    "booking": {
+     "22:20": "https://s.pathe.fr/fr/V3269S133551/booking"
+    }
+   },
+   {
+    "title": "Violent Night 2",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3269S133555/booking"
+    }
+   }
+  ]
+ },
+ "pathe-montparnos": {
+  "date": "2026-12-30",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "L’Homme qui s’envola",
+    "showtimes": [
+     "10:30",
+     "14:30",
+     "16:45",
+     "19:00",
+     "21:10"
+    ],
+    "booking": {
+     "10:30": "https://s.pathe.fr/fr/V3127S41243/booking",
+     "14:30": "https://s.pathe.fr/fr/V3127S41242/booking",
+     "16:45": "https://s.pathe.fr/fr/V3127S41241/booking",
+     "19:00": "https://s.pathe.fr/fr/V3127S41239/booking",
+     "21:10": "https://s.pathe.fr/fr/V3127S41245/booking"
+    }
+   },
+   {
+    "title": "Avis de tempête",
+    "showtimes": [
+     "11:00",
+     "13:30",
+     "15:35",
+     "19:10",
+     "21:20"
+    ],
+    "booking": {
+     "11:00": "https://s.pathe.fr/fr/V3127S41235/booking",
+     "13:30": "https://s.pathe.fr/fr/V3127S41230/booking",
+     "15:35": "https://s.pathe.fr/fr/V3127S41231/booking",
+     "19:10": "https://s.pathe.fr/fr/V3127S41232/booking",
+     "21:20": "https://s.pathe.fr/fr/V3127S41236/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "10:15",
+     "13:15",
+     "16:10",
+     "17:40",
+     "20:30"
+    ],
+    "booking": {
+     "10:15": "https://s.pathe.fr/fr/V3127S41217/booking",
+     "13:15": "https://s.pathe.fr/fr/V3127S41222/booking",
+     "16:10": "https://s.pathe.fr/fr/V3127S41224/booking",
+     "17:40": "https://s.pathe.fr/fr/V3127S41227/booking",
+     "20:30": "https://s.pathe.fr/fr/V3127S41234/booking"
+    }
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "10:15",
+     "13:45",
+     "17:00",
+     "20:15"
+    ],
+    "booking": {
+     "10:15": "https://s.pathe.fr/fr/V3127S41216/booking",
+     "13:45": "https://s.pathe.fr/fr/V3127S41221/booking",
+     "17:00": "https://s.pathe.fr/fr/V3127S41225/booking",
+     "20:15": "https://s.pathe.fr/fr/V3127S41228/booking"
+    }
+   },
+   {
+    "title": "Le Noël d'Ernest et Célestine",
+    "showtimes": [
+     "13:05"
+    ],
+    "booking": {
+     "13:05": "https://s.pathe.fr/fr/V3127S41246/booking"
+    }
+   }
+  ]
+ },
+ "pathe-palace": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "21:45",
+     "23:15"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3118S40823/booking",
+     "23:15": "https://s.pathe.fr/fr/V3118S40821/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "22:45",
+     "23:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3118S37760/booking",
+     "23:45": "https://s.pathe.fr/fr/V3118S40820/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "23:15",
+     "23:45"
+    ],
+    "booking": {
+     "23:15": "https://s.pathe.fr/fr/V3118S40822/booking",
+     "23:45": "https://s.pathe.fr/fr/V3118S40819/booking"
+    }
+   }
+  ]
+ },
+ "pathe-parnasse": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3128S214998/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "20:45",
+     "22:30",
+     "23:00"
+    ],
+    "booking": {
+     "20:45": "https://s.pathe.fr/fr/V3128S214991/booking",
+     "22:30": "https://s.pathe.fr/fr/V3128S214997/booking",
+     "23:00": "https://s.pathe.fr/fr/V3128S215001/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:15",
+     "22:00",
+     "22:45",
+     "23:15"
+    ],
+    "booking": {
+     "21:15": "https://s.pathe.fr/fr/V3128S214992/booking",
+     "22:00": "https://s.pathe.fr/fr/V3128S214994/booking",
+     "22:45": "https://s.pathe.fr/fr/V3128S215000/booking",
+     "23:15": "https://s.pathe.fr/fr/V3128S215002/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3128S214993/booking"
+    }
+   },
+   {
+    "title": "Jupiter",
+    "showtimes": [
+     "22:00",
+     "23:55"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3128S214995/booking",
+     "23:55": "https://s.pathe.fr/fr/V3128S215003/booking"
+    }
+   },
+   {
+    "title": "Wildwood : La Prophétie de la forêt",
+    "showtimes": [
+     "22:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3128S214996/booking"
+    }
+   },
+   {
+    "title": "La Bola Negra",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3128S214999/booking"
+    }
+   }
+  ]
+ },
+ "pathe-quai-d-ivry": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:45"
+    ],
+    "booking": {
+     "22:45": "https://s.pathe.fr/fr/V3221S172410/booking"
+    }
+   },
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "23:20"
+    ],
+    "booking": {
+     "23:20": "https://s.pathe.fr/fr/V3221S172441/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:10",
+     "22:30",
+     "23:00",
+     "23:10",
+     "23:30"
+    ],
+    "booking": {
+     "22:30": "https://s.pathe.fr/fr/V3221S172412/booking",
+     "23:00": "https://s.pathe.fr/fr/V3221S172409/booking",
+     "23:10": "https://s.pathe.fr/fr/V3221S172418/booking",
+     "23:30": "https://s.pathe.fr/fr/V3221S172380/booking",
+     "21:10": "https://s.pathe.fr/fr/V3221S172417/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:20",
+     "22:00",
+     "22:50"
+    ],
+    "booking": {
+     "21:20": "https://s.pathe.fr/fr/V3221S172416/booking",
+     "22:00": "https://s.pathe.fr/fr/V3221S172415/booking",
+     "22:50": "https://s.pathe.fr/fr/V3221S172379/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:10"
+    ],
+    "booking": {
+     "22:10": "https://s.pathe.fr/fr/V3221S172414/booking"
+    }
+   },
+   {
+    "title": "Mon beau-père, ma belle-fille et moi",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3221S172413/booking"
+    }
+   },
+   {
+    "title": "Kraken",
+    "showtimes": [
+     "22:40"
+    ],
+    "booking": {
+     "22:40": "https://s.pathe.fr/fr/V3221S172411/booking"
+    }
+   }
+  ]
+ },
+ "pathe-saint-denis": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "King",
+    "showtimes": [
+     "21:00",
+     "21:10"
+    ],
+    "booking": {
+     "21:00": "https://s.pathe.fr/fr/V3205S105509/booking",
+     "21:10": "https://s.pathe.fr/fr/V3205S106238/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3205S105927/booking"
+    }
+   },
+   {
+    "title": "Irandu Vaanam",
+    "showtimes": [
+     "21:20"
+    ],
+    "booking": {
+     "21:20": "https://s.pathe.fr/fr/V3205S106224/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:30"
+    ],
+    "booking": {
+     "21:30": "https://s.pathe.fr/fr/V3205S105516/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V3205S105928/booking"
+    }
+   }
+  ]
+ },
+ "pathe-wepler": {
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T22:33:22+01:00",
+  "films": [
+   {
+    "title": "I Play Rocky",
+    "showtimes": [
+     "21:50"
+    ],
+    "booking": {
+     "21:50": "https://s.pathe.fr/fr/V3010S180051/booking"
+    }
+   },
+   {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "showtimes": [
+     "22:15"
+    ],
+    "booking": {
+     "22:15": "https://s.pathe.fr/fr/V3010S180053/booking"
+    }
+   },
+   {
+    "title": "Hunger Games : Lever de soleil sur la moisson",
+    "showtimes": [
+     "21:25"
+    ],
+    "booking": {
+     "21:25": "https://s.pathe.fr/fr/V3010S180047/booking"
+    }
+   },
+   {
+    "title": "Avengers: Doomsday",
+    "showtimes": [
+     "21:35",
+     "21:50"
+    ],
+    "booking": {
+     "21:35": "https://s.pathe.fr/fr/V3010S180048/booking",
+     "21:50": "https://s.pathe.fr/fr/V3010S180050/booking"
+    }
+   },
+   {
+    "title": "Dune : Troisième partie",
+    "showtimes": [
+     "21:45"
+    ],
+    "booking": {
+     "21:45": "https://s.pathe.fr/fr/V3010S180049/booking"
+    }
+   },
+   {
+    "title": "Changer l'eau des fleurs",
+    "showtimes": [
+     "22:00"
+    ],
+    "booking": {
+     "22:00": "https://s.pathe.fr/fr/V3010S180052/booking"
+    }
+   }
+  ]
+ }
+}
