@@ -89,11 +89,16 @@ def key(text):
     return re.sub(r'[^a-z0-9]+', '', plain.lower())
 
 
-def pathe_link(url):
-    """Pathé's own booking page, in French, without the source's tracking parameters."""
-    if not url or not url.startswith('https://s.pathe.fr/'):
+def booking_link(url):
+    """A booking page: https only, without the source's tracking parameters."""
+    if not url or not url.startswith('https://'):
         return None
-    return url.split('?')[0].replace('s.pathe.fr/en/', 's.pathe.fr/fr/')
+    parts = urllib.parse.urlsplit(url)
+    if parts.netloc == 's.pathe.fr':
+        return 'https://s.pathe.fr' + parts.path.replace('/en/', '/fr/', 1)
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+             if not k.startswith(('utm_', 'mtm_')) and k != 'partenaire']
+    return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query)))
 
 
 class Programme:
@@ -130,7 +135,7 @@ class Programme:
             return
         film = self.shows.setdefault((cinema, day, key(title) or title), {'title': title, 'times': {}, 'booking': {}})
         film['times'].setdefault(hour, set()).add(source)
-        link = pathe_link(booking)
+        link = booking_link(booking)
         if link:
             film['booking'].setdefault(hour, link)
 

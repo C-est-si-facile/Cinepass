@@ -11,7 +11,8 @@
     "lng": 2.388226,
     "name": "3 Cinés Robespierre",
     "postal_code": "94400",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://3cines.vitry94.fr/"
   },
   {
     "id": "4-delta",
@@ -39,7 +40,8 @@
     "lng": 2.327922,
     "name": "5 Caumartin",
     "postal_code": "75009",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.multicine.fr/?theater=C0012/"
   },
   {
     "id": "7-parnassiens",
@@ -53,7 +55,8 @@
     "lng": 2.3275801,
     "name": "7 Parnassiens",
     "postal_code": "75014",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.parnassiens.com/"
   },
   {
     "id": "archipel",
@@ -67,7 +70,8 @@
     "lng": 2.3546014,
     "name": "L'Archipel",
     "postal_code": "75010",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.larchipel.net/"
   },
   {
     "id": "arlequin",
@@ -81,7 +85,8 @@
     "lng": 2.3303775,
     "name": "L'Arlequin",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "http://www.dulaccinemas.com/cinema/2625/arlequin/seances"
   },
   {
     "id": "balzac",
@@ -95,7 +100,8 @@
     "lng": 2.2998506,
     "name": "Balzac",
     "postal_code": "75008",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.cinemabalzac.com/"
   },
   {
     "id": "chaplin-denfert",
@@ -109,7 +115,8 @@
     "lng": 2.3309524,
     "name": "Chaplin Denfert",
     "postal_code": "75014",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.lescinemaschaplin.fr/films/"
   },
   {
     "id": "chaplin-saint-lambert",
@@ -123,7 +130,8 @@
     "lng": 2.2985619,
     "name": "Chaplin Saint Lambert",
     "postal_code": "75015",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.lescinemaschaplin.fr/"
   },
   {
     "id": "christine-21",
@@ -137,7 +145,8 @@
     "lng": 2.3402087,
     "name": "Christine 21",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://pariscinemaclub.com/"
   },
   {
     "id": "cine-massy",
@@ -165,7 +174,8 @@
     "lng": 2.3268604,
     "name": "Cinéma des Cinéastes",
     "postal_code": "75017",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.cinema-des-cineastes.fr/"
   },
   {
     "id": "cinema-du-pantheon",
@@ -179,7 +189,8 @@
     "lng": 2.3423381,
     "name": "Cinéma du Panthéon",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.cinemadupantheon.fr/"
   },
   {
     "id": "cinema-landowski",
@@ -207,7 +218,8 @@
     "lng": 2.2943517,
     "name": "Cinéma Mac-Mahon",
     "postal_code": "75017",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.cinemamacmahon.com/"
   },
   {
     "id": "ecoles-21",
@@ -221,7 +233,8 @@
     "lng": 2.3489641,
     "name": "Ecoles 21",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://pariscinemaclub.com/"
   },
   {
     "id": "ecran-saint-denis",
@@ -263,7 +276,8 @@
     "lng": 2.3166648,
     "name": "L'Entrepôt",
     "postal_code": "75014",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.cinemalentrepot.fr/"
   },
   {
     "id": "epee-de-bois",
@@ -291,7 +305,8 @@
     "lng": 2.3495806,
     "name": "L'Escurial Panorama",
     "postal_code": "75013",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://dulaccinemas.com/"
   },
   {
     "id": "espace-1789",
@@ -319,7 +334,8 @@
     "lng": 2.3442403,
     "name": "Espace St Michel",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "http://cinemasaintmichel.free.fr/"
   },
   {
     "id": "filmotheque-quartier-latin",
@@ -333,7 +349,8 @@
     "lng": 2.34281,
     "name": "Filmothèque du Quartier Latin",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.lafilmotheque.fr/"
   },
   {
     "id": "gaumont-disney-village",
@@ -347,7 +364,8 @@
     "lng": 2.7831776,
     "name": "Gaumont Disney Village",
     "postal_code": "77700",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-gaumont-disney-village"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-gaumont-disney-village",
+    "website": "https://www.pathe.fr/cinemas/cinema-gaumont-disney-village"
   },
   {
     "id": "la-geode",
@@ -361,7 +379,8 @@
     "lng": 2.3886668,
     "name": "La Géode",
     "postal_code": "75019",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-la-geode"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-la-geode",
+    "website": "https://www.pathe.fr/cinemas/cinema-la-geode"
   },
   {
     "id": "la-pleiade",
@@ -389,7 +408,8 @@
     "lng": 2.3553789,
     "name": "Le Brady Cinéma Théâtre",
     "postal_code": "75010",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "http://www.lebrady.fr/horaires/"
   },
   {
     "id": "le-capitole",
@@ -417,7 +437,8 @@
     "lng": 2.352131,
     "name": "Le Grand Action",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "http://www.legrandaction.com"
   },
   {
     "id": "le-jeu-de-paume",
@@ -431,7 +452,8 @@
     "lng": 2.3240942,
     "name": "Le Jeu de Paume",
     "postal_code": "75001",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://jeudepaume.org/"
   },
   {
     "id": "le-lido",
@@ -459,7 +481,8 @@
     "lng": 2.330402,
     "name": "Le Lucernaire",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.lucernaire.fr/"
   },
   {
     "id": "le-saint-andre-des-arts",
@@ -473,7 +496,8 @@
     "lng": 2.3420633,
     "name": "Le Saint André des Arts",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://cinemasaintandre.com/"
   },
   {
     "id": "les-3-luxembourg",
@@ -487,7 +511,8 @@
     "lng": 2.3408193,
     "name": "Les 3 Luxembourg",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.lestroisluxembourg.com/"
   },
   {
     "id": "les-3-pierrots-saint-cloud",
@@ -515,7 +540,8 @@
     "lng": 2.3101706,
     "name": "Les 7 Batignolles",
     "postal_code": "75017",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-les-7-batignolles"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-les-7-batignolles",
+    "website": "https://www.pathe.fr/cinemas/cinema-les-7-batignolles"
   },
   {
     "id": "les-capucins",
@@ -543,7 +569,8 @@
     "lng": 2.3536193,
     "name": "Luminor Hôtel de Ville",
     "postal_code": "75004",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "http://www.luminor-hoteldeville.com/horaires/"
   },
   {
     "id": "majestic-bastille",
@@ -557,7 +584,8 @@
     "lng": 2.3700045,
     "name": "Majestic Bastille",
     "postal_code": "75011",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://dulaccinemas.com/"
   },
   {
     "id": "majestic-passy",
@@ -571,7 +599,8 @@
     "lng": 2.2822472,
     "name": "Majestic Passy",
     "postal_code": "75016",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://dulaccinemas.com/"
   },
   {
     "id": "max-linder",
@@ -585,7 +614,8 @@
     "lng": 2.3448472,
     "name": "Max Linder",
     "postal_code": "75009",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://maxlinder.com/#programme"
   },
   {
     "id": "nouvel-odeon",
@@ -599,7 +629,8 @@
     "lng": 2.3418255,
     "name": "Nouvel Odéon",
     "postal_code": "75006",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://www.nouvelodeon.com/"
   },
   {
     "id": "pathe-aeroville",
@@ -627,7 +658,8 @@
     "lng": 2.3277572,
     "name": "Pathé Alésia",
     "postal_code": "75014",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-alesia"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-alesia",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-alesia"
   },
   {
     "id": "pathe-aquaboulevard",
@@ -641,7 +673,8 @@
     "lng": 2.276145,
     "name": "Pathé Aquaboulevard",
     "postal_code": "75015",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-aquaboulevard"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-aquaboulevard",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-aquaboulevard"
   },
   {
     "id": "pathe-beaugrenelle",
@@ -655,7 +688,8 @@
     "lng": 2.2827333,
     "name": "Pathé Beaugrenelle",
     "postal_code": "75015",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-beaugrenelle"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-beaugrenelle",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-beaugrenelle"
   },
   {
     "id": "pathe-belle-epine",
@@ -683,7 +717,8 @@
     "lng": 2.3344945,
     "name": "Pathé BNP Paribas",
     "postal_code": "75002",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-bnp-paribas"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-bnp-paribas",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-bnp-paribas"
   },
   {
     "id": "pathe-boulogne",
@@ -697,7 +732,8 @@
     "lng": 2.2392755,
     "name": "Pathé Boulogne",
     "postal_code": "92100",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-boulogne"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-boulogne",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-boulogne"
   },
   {
     "id": "pathe-carre-senart",
@@ -739,7 +775,8 @@
     "lng": 2.296443,
     "name": "Pathé Convention",
     "postal_code": "75015",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-convention"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-convention",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-convention"
   },
   {
     "id": "pathe-dammarie",
@@ -767,7 +804,8 @@
     "lng": 2.2375611,
     "name": "Pathé Île Seguin",
     "postal_code": "92100",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-ile-seguin"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-ile-seguin",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-ile-seguin"
   },
   {
     "id": "pathe-la-villette",
@@ -781,7 +819,8 @@
     "lng": 2.3886788,
     "name": "Pathé La Villette",
     "postal_code": "75019",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-la-villette"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-la-villette",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-la-villette"
   },
   {
     "id": "pathe-les-fauvettes",
@@ -795,7 +834,8 @@
     "lng": 2.3536612,
     "name": "Pathé Les Fauvettes",
     "postal_code": "75013",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-les-fauvettes"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-les-fauvettes",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-les-fauvettes"
   },
   {
     "id": "pathe-levallois",
@@ -809,7 +849,8 @@
     "lng": 2.2965154,
     "name": "Pathé Levallois",
     "postal_code": "92300",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-levallois"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-levallois",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-levallois"
   },
   {
     "id": "pathe-massy",
@@ -837,7 +878,8 @@
     "lng": 2.3243857,
     "name": "Pathé Montparnos",
     "postal_code": "75014",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-montparnos"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-montparnos",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-montparnos"
   },
   {
     "id": "pathe-palace",
@@ -851,7 +893,8 @@
     "lng": 2.3338512,
     "name": "Pathé Palace",
     "postal_code": "75009",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-palace"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-palace",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-palace"
   },
   {
     "id": "pathe-parnasse",
@@ -865,7 +908,8 @@
     "lng": 2.3244487,
     "name": "Pathé Parnasse",
     "postal_code": "75014",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-parnasse"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-parnasse",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-parnasse"
   },
   {
     "id": "pathe-quai-d-ivry",
@@ -879,7 +923,8 @@
     "lng": 2.3883615,
     "name": "Pathé Quai d'Ivry",
     "postal_code": "94200",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-quai-d-ivry"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-quai-d-ivry",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-quai-d-ivry"
   },
   {
     "id": "pathe-saint-denis",
@@ -893,7 +938,8 @@
     "lng": 2.3632085,
     "name": "Pathé Saint-Denis",
     "postal_code": "93210",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-saint-denis"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-saint-denis",
+    "website": "https://www.pathe.fr/cinemas/cinema-pathe-saint-denis"
   },
   {
     "id": "pathe-wepler",
@@ -907,7 +953,8 @@
     "lng": 2.3279381,
     "name": "Pathé Wepler",
     "postal_code": "75018",
-    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-wepler"
+    "source_url": "https://www.pathe.fr/cinemas/cinema-pathe-wepler",
+    "website": "https://pathe.fr/cinemas/cinema-pathe-wepler"
   },
   {
     "id": "publicis-cinemas",
@@ -935,7 +982,8 @@
     "lng": 2.3430386,
     "name": "Les Reflets Medicis",
     "postal_code": "75005",
-    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf"
+    "source_url": "https://media.pathe.fr/files/conditions/ReseauCinePassCineCartes.pdf",
+    "website": "https://dulaccinemas.com/"
   },
   {
     "id": "saint-germain-des-pres",

@@ -40,9 +40,13 @@
   .times{display:flex;flex-wrap:wrap;gap:6px}
   .times a,.times button{display:inline-block;padding:7px 11px;border:1px solid transparent;border-radius:8px;background:#F1F2F5;color:#14161C;text-decoration:none;font-weight:600;font-size:13px;font-variant-numeric:tabular-nums}
   .times a{background:#FFC400}
+  .times a.site{background:#F1F2F5;text-decoration:underline}
   .times .chosen{border-color:#14161C;box-shadow:0 0 0 1px #14161C}
   .row.chosen{background:#FFF6D1;border-radius:10px;padding:12px 8px}
   .name{padding:0;border:0;background:none;text-align:left}
+  .name b{text-decoration:underline;text-underline-offset:3px}
+  .actions{display:flex;flex-wrap:wrap;gap:8px}
+  a.plain{display:inline-flex;align-items:center;color:#14161C;text-decoration:none}
   .pin.chosen{border:4px solid #fff;box-shadow:0 0 0 4px #FF3B30,0 2px 10px rgba(0,0,0,.6)}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px}
   .card{text-align:left;display:flex;gap:14px;align-items:center;padding:12px;border-radius:18px;border:1px solid #E6E6E2;background:#fff}
@@ -201,10 +205,14 @@
       <span class="card-text"><span class="display">${esc(title)}</span><span class="muted">${esc(sub)}</span><span style="font-size:13px;font-weight:600">${esc(next)}</span></span></button>`;
   }
 
-  function timeHtml(t, url){
-    return url && url.startsWith('https://s.pathe.fr/')
-      ? `<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="Réserver la séance de ${esc(t)} sur Pathé">${esc(t)}</a>`
-      : `<button type="button">${esc(t)}</button>`;
+  // Yellow: the booking page of that showtime. Underlined: the cinema's own website, when there is no booking link.
+  function timeHtml(t, url, id){
+    if (url && url.startsWith('https://'))
+      return `<a href="${esc(url)}" target="_blank" rel="noopener" aria-label="Réserver la séance de ${esc(t)}">${esc(t)}</a>`;
+    const cinema = cinemas.find(c => c.id === id), site = cinema && cinema.website;
+    if (site && /^https?:\/\//.test(site))
+      return `<a class="site" href="${esc(site)}" target="_blank" rel="noopener" aria-label="Séance de ${esc(t)} : site du cinéma">${esc(t)}</a>`;
+    return `<button type="button">${esc(t)}</button>`;
   }
 
   function panelHtml(films, list){
@@ -219,9 +227,16 @@
       sub = [c.address, c.postal_code + ' ' + c.city].filter(Boolean).join(', ') + km(c) + (x && x.date ? ' · séances du ' + dayLabel(x.date) : '');
       rows = x ? x.prog.map(f => ({name:f.title, meta:'', times:f.times, booking:f.booking, id:c.id})) : [];
     }
-    return `<div class="panel-top">${picture}<div><h2>${esc(title)}</h2><div class="muted">${esc(sub)}</div></div><button type="button" class="plain" data-close>Fermer</button></div>`
-      + (rows.some(r => r.times.some(t => r.booking[t])) ? '<p class="muted" style="margin:0">Horaires en jaune : réservation sur Pathé.</p>' : '')
-      + rows.map(r => `<div class="row${state.sel.type === 'film' && r.id === state.hl ? ' chosen' : ''}" data-cinema="${esc(r.id)}"><div><button type="button" class="name"><b>${esc(r.name)}</b></button><div class="muted">${esc(r.meta)}</div></div><div class="times">${r.times.map(t => timeHtml(t, r.booking[t])).join('')}</div></div>`).join('')
+    let links = '';
+    if (state.sel.type === 'cinema') {
+      const c = cinemas.find(x => x.id === state.sel.id);
+      const route = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(c.lat + ',' + c.lng);
+      const site = c.website && /^https?:\/\//.test(c.website) ? `<a class="plain" href="${esc(c.website)}" target="_blank" rel="noopener">Site du cinéma</a>` : '';
+      links = `<div class="actions"><a class="plain" href="${route}" target="_blank" rel="noopener">Itinéraire</a>${site}</div>`;
+    }
+    return `<div class="panel-top">${picture}<div><h2>${esc(title)}</h2><div class="muted">${esc(sub)}</div></div><button type="button" class="plain" data-close>Fermer</button></div>` + links
+      + (rows.length ? '<p class="muted" style="margin:0">Horaires en jaune : réservation en ligne. Horaires soulignés : site du cinéma.</p>' : '')
+      + rows.map(r => `<div class="row${state.sel.type === 'film' && r.id === state.hl ? ' chosen' : ''}" data-cinema="${esc(r.id)}"><div>${state.sel.type === 'film' ? `<button type="button" class="name open-cinema"><b>${esc(r.name)}</b></button>` : `<b>${esc(r.name)}</b>`}<div class="muted">${esc(r.meta)}</div></div><div class="times">${r.times.map(t => timeHtml(t, r.booking[t], r.id)).join('')}</div></div>`).join('')
       + (rows.length ? '' : '<p class="muted">Aucune séance relevée pour ces filtres.</p>');
   }
 
@@ -292,6 +307,8 @@
     showMap(false);
     state.sel = {type, id};
     state.hl = type === 'cinema' ? id : null;
+    const hash = type === 'cinema' ? '#cinema=' + encodeURIComponent(id) : '';
+    if (location.hash !== hash) history.pushState(null, '', hash || location.pathname + location.search);
     render();
     $('panel').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
     focusMap();
@@ -319,8 +336,13 @@
   $('search').addEventListener('input', (e) => { state.q = e.target.value; state.limit = 18; state.sel = null; state.hl = null; render(); });
   $('grid').addEventListener('click', (e) => { const b = e.target.closest('.card'); if (b) select(b.dataset.type, b.dataset.id); });
   $('panel').addEventListener('click', (e) => {
-    if (e.target.closest('[data-close]')) { state.sel = null; state.hl = null; return render(); }
+    if (e.target.closest('[data-close]')) {
+      state.sel = null; state.hl = null;
+      if (location.hash) history.pushState(null, '', location.pathname + location.search);
+      return render();
+    }
     const row = e.target.closest('.row');
+    if (row && e.target.closest('.open-cinema')) return select('cinema', row.dataset.cinema);
     if (!row || !e.target.closest('a,button')) return;
     document.querySelectorAll('#panel .times .chosen').forEach(x => x.classList.remove('chosen'));
     const time = e.target.closest('.times a,.times button');
@@ -353,6 +375,14 @@
     }, err => { reset(); alert('Impossible de récupérer votre position : ' + err.message); }, {enableHighAccuracy:true, timeout:10000});
   });
 
+  // Opens the cinema page named in the address, or closes it after "back".
+  function fromAddress(){
+    const id = location.hash.startsWith('#cinema=') ? decodeURIComponent(location.hash.slice(8)) : null;
+    if (id && cinemas.some(c => c.id === id)) return select('cinema', id);
+    if (state.sel && state.sel.type === 'cinema') { state.sel = null; state.hl = null; render(); }
+  }
+  window.addEventListener('popstate', fromAddress);
+
   async function boot(){
     // The list stays usable if the map library cannot be loaded.
     if (window.L) {
@@ -365,6 +395,7 @@
     try { seances = await loadJson('data/seances.json'); } catch (e) { /* cinemas still shown */ }
     try { posters = await loadJson('data/affiches.json'); } catch (e) { /* posters are optional */ }
     render();
+    fromAddress();
   }
   boot();
 })();
